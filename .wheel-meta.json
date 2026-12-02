@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1056,
+  "structure": "wheel",
+  "slug": "canberrahomeloanbroker-164",
+  "project": "mortgage-brokers-canberra-suburb-guide-b06c23a10337da2376143172",
+  "parent_t1_ref": "canberrahomeloanbroker-014",
+  "node_role": "buffer",
+  "money_target": "canberrahomeloanbroker.com.au",
+  "primary_kw": "mortgage brokers canberra suburb guide",
+  "intended_url": "https://aumedia.neocities.org/mortgage-brokers-canberra-suburb-guide-b06c23a10337da2376143172/",
+  "tier": "T2",
+  "writeback_nonce": "12bc4557577fd170",
+  "links": [
+    {
+      "target_url": "https://s3.ap-southeast-2.amazonaws.com/canberrahomeloanbroker-014/mortgage-brokers-canberra.html",
+      "anchor": "Mortgage Brokers Canberra: A Practical Borrower Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
